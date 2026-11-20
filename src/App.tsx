@@ -8,6 +8,7 @@ import { Navigate } from "react-router-dom";   // à fusionner dans l'import exi
 import Download from "./pages/Download";
 import Feedback from "./pages/Feedback";
 import Themes from "./pages/Themes";
+import Comparatif from "./pages/Comparatif";
 import Changelog from "./pages/Changelog";
 import Privacy from "./pages/Privacy";
 import { REPO } from "./config";
@@ -41,6 +42,7 @@ export default function App() {
             <NavLink to="/wiki">Wiki</NavLink>
             <NavLink to="/telecharger">Télécharger</NavLink>
             <NavLink to="/themes">Thèmes</NavLink>
+            <NavLink to="/comparatif">Comparatif</NavLink>
             <NavLink to="/changelog">Changelog</NavLink>
             <NavLink to="/feedback">Feedback</NavLink>
           </nav>
@@ -62,6 +64,7 @@ export default function App() {
           <Route path="/decouvrir" element={<Navigate to="/wiki" replace />} />
           <Route path="/telecharger" element={<Download />} />
           <Route path="/themes" element={<Themes />} />
+          <Route path="/comparatif" element={<Comparatif />} />
           <Route path="/changelog" element={<Changelog />} />
           <Route path="/feedback" element={<Feedback />} />
           <Route path="/privacy" element={<Privacy />} />
@@ -73,6 +76,7 @@ export default function App() {
           <span>© {new Date().getFullYear()} AetherVault Media — fait avec ❤️ et libmpv.</span>
           <span style={{ display: "flex", gap: 18, flexWrap: "wrap" }}>
             <Link to="/themes">Thèmes</Link>
+            <Link to="/comparatif">Comparatif</Link>
             <Link to="/changelog">Changelog</Link>
             <Link to="/privacy">Confidentialité</Link>
             <a href={`https://github.com/${REPO}`} target="_blank" rel="noreferrer">GitHub</a>
