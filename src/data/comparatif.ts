@@ -99,7 +99,7 @@ export const POS_CARDS: PosCard[] = [
     tagline:
       "Le coffre-fort multimédia. Une app Tauri (Rust + React) qui réunit films, séries, animés, manga, BD, romans, musique, TV, Torrent (Decypharr) et diffusion TV/Android — chiffrée, sans le moindre compte.",
     price: "Gratuit, intégral",
-    lic: "MIT",
+    lic: "AGPL-3.0",
     ideal: "les collectionneurs privacy-first sur Windows, Mac, Linux — avec compagnon Android & TV.",
     feats: [
       ["Coffre privé AES-256-GCM + Argon2id", "unique sur le marché"],
@@ -177,13 +177,13 @@ export const GROUPS: Group[] = [
       [
         "Code entièrement open source",
         "Auditable, forkable",
-        Y("MIT"),
+        Y("AGPL-3.0"),
         N("Propriétaire"),
         Y("GPL-2.0"),
         N("Cœur fermé depuis 2018"),
         Y("GPL-2.0"),
       ],
-      ["Licence", "", T("MIT"), T("Propriétaire"), T("GPL-2.0"), T("Propriétaire"), T("GPL-2.0")],
+      ["Licence", "", T("AGPL-3.0"), T("Propriétaire"), T("GPL-2.0"), T("Propriétaire"), T("GPL-2.0")],
       [
         "Utilisation 100 % hors ligne",
         "",
@@ -474,8 +474,8 @@ export const FORCES: Force[] = [
   },
   {
     icon: "i-coin",
-    t: "Gratuit, MIT, sans étage payant",
-    d: "Pas de Pass, pas de Premiere, pas de chaînes FAST sponsorisées. Licence permissive, code auditable — le contraire du freemium.",
+    t: "Gratuit, AGPL-3.0, sans étage payant",
+    d: "Pas de Pass, pas de Premiere, pas de chaînes FAST sponsorisées. Licence libre copyleft AGPL-3.0, code auditable — le contraire du freemium.",
   },
   {
     icon: "i-bolt",
@@ -529,7 +529,7 @@ export const DUELS: Duel[] = [
       ["Le coffre chiffré", "AES-256-GCM + Argon2id, inexistant chez Plex."],
       ["Zéro compte, zéro cloud", "vs authentification centrale et services Plex obligatoires."],
       ["Manga, BD, romans natifs", "Plex ne lit aucune bibliothèque écrite."],
-      ["Gratuit intégral, MIT", "vs Remote Watch Pass dès 1,99 $/mois et Pass à 249,99 $ à vie*."],
+      ["Gratuit intégral, AGPL-3.0", "vs Remote Watch Pass dès 1,99 $/mois et Pass à 249,99 $ à vie*."],
     ],
     rv: [
       ["Apps partout", "TV, consoles, mobiles : 18 ans d\u2019écosystème."],
@@ -560,10 +560,10 @@ export const DUELS: Duel[] = [
   },
   {
     rival: "emby",
-    head: "Le premium fermé face au MIT ouvert.",
+    head: "Le premium fermé face à l\u2019AGPL-3.0 ouvert.",
     av: [
       ["Gratuit sans étage payant", "pas de Premiere pour débloquer le meilleur."],
-      ["Code MIT auditable", "vs cœur propriétaire fermé depuis 2018."],
+      ["Code AGPL-3.0 auditable", "vs cœur propriétaire fermé depuis 2018."],
       ["Coffre chiffré & EXIF filtré", "la confidentialité comme fonction, pas comme promesse."],
       ["Bibliothèque écrite native", "manga, webtoon, BD, romans avec suivi complet."],
     ],
@@ -720,7 +720,7 @@ export const QUIZ: QuizQuestion[] = [
         t: "0 €, pour toujours",
         w: { av: 2, jelly: 2, kodi: 2 },
         why: {
-          av: "Gratuit intégral, MIT, aucun étage payant — jamais.",
+          av: "Gratuit intégral, AGPL-3.0, aucun étage payant — jamais.",
           jelly: "Tout est gratuit, y compris le transcodage matériel.",
           kodi: "Gratuit depuis 2002, addons compris.",
         },
@@ -775,7 +775,7 @@ export const FAQ: FaqItem[] = [
   },
   {
     q: "C\u2019est gratuit… quel est le piège ?",
-    a: "Il n\u2019y a pas de piège commercial : <b>licence MIT, aucune fonction payante, pas de pub</b>. Projet jeune (v0.9.1) et pas encore d\u2019app native iOS/consoles, même si Android possède désormais son APK dédié <b>AetherVault Diffusion</b>. En build depuis les sources, il faut fournir libmpv ; les installateurs officiels l\u2019embarquent.",
+    a: "Il n\u2019y a pas de piège commercial : <b>licence AGPL-3.0, aucune fonction payante, pas de pub</b>. Projet jeune (v0.9.1) et pas encore d\u2019app native iOS/consoles, même si Android possède désormais son APK dédié <b>AetherVault Diffusion</b>. En build depuis les sources, il faut fournir libmpv ; les installateurs officiels l\u2019embarquent.",
   },
   {
     q: "Puis-je vraiment lire mes mangas et mes BD ?",

@@ -92,7 +92,7 @@ export default function Download() {
         <ShieldCheck size={28} style={{ color: "var(--accent-2)", marginBottom: 10 }} />
         <h2>Vérifier toutes les versions &amp; notes de publication</h2>
         <p className="sub" style={{ margin: "10px auto 22px" }}>
-          Tous les binaires sont compilés publiquement via GitHub Actions et disponibles sous licence MIT.
+          Tous les binaires sont compilés publiquement via GitHub Actions et disponibles sous licence AGPL-3.0.
         </p>
         <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
           <a className="btn btn--primary" href={`https://github.com/${REPO}/releases`} target="_blank" rel="noreferrer">

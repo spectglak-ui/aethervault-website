@@ -171,7 +171,7 @@ const SECTIONS: WikiSection[] = [
     points: [
       "Aucun abonnement, aucun compte en ligne obligatoire, aucun tracker ni télémétrie ;",
       "Base SQLite locale (mode WAL) et coffre chiffré localement ;",
-      "Code open source sous licence MIT pour Windows, macOS, Linux et compagnon Android.",
+      "Code open source sous licence AGPL-3.0 pour Windows, macOS, Linux et compagnon Android.",
     ],
   },
 ];

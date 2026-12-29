@@ -64,7 +64,7 @@ const FEATURES: { icon: LucideIcon; t: string; d: string }[] = [
 
 const MARQUEE: { icon: LucideIcon; label: string }[] = [
   { icon: ShieldCheck, label: "100 % local" },
-  { icon: Code2, label: "Open source MIT" },
+  { icon: Code2, label: "Open source AGPL-3.0" },
   { icon: EyeOff, label: "Sans tracker" },
   { icon: Monitor, label: "Windows · Linux · macOS" },
   { icon: Smartphone, label: "Android Diffusion APK" },

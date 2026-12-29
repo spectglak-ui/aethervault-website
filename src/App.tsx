@@ -79,6 +79,7 @@ export default function App() {
             <Link to="/comparatif">Comparatif</Link>
             <Link to="/changelog">Changelog</Link>
             <Link to="/privacy">Confidentialité</Link>
+            <a href={`https://github.com/${REPO}/blob/main/LICENSE.txt`} target="_blank" rel="noreferrer">Licence AGPL-3.0</a>
             <a href={`https://github.com/${REPO}`} target="_blank" rel="noreferrer">GitHub</a>
           </span>
         </div>
